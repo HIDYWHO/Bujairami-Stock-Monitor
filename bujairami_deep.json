@@ -1,9 +1,9 @@
 {
-  "cursor": "bujairami-lolliepop|eau de parfum",
+  "cursor": "bujairami-mafia-boss|extrait de parfum",
   "items": {
     "bujairami-drip-no-7|eau de parfum": {
       "stock": "out",
-      "checked": 1794396046
+      "checked": 1797721515
     },
     "bujairami-aussie-glow|extrait de parfum": {
       "stock": "out",
@@ -11,19 +11,15 @@
     },
     "bujairami-dead-serious|extrait de parfum": {
       "stock": "out",
-      "checked": 1794396044
+      "checked": 1797721510
     },
     "bujairami-executor|extrait de parfum": {
       "stock": "out",
-      "checked": 1794396050
+      "checked": 1797721518
     },
     "bujairami-its-all-roses|extrait de parfum": {
       "stock": "out",
-      "checked": 1794396052
-    },
-    "bujairami-lolliepop|eau de parfum": {
-      "stock": "in",
-      "checked": 1794396061
+      "checked": 1797721526
     },
     "bujairami-notorious|eau de parfum": {
       "stock": "out",
@@ -31,15 +27,15 @@
     },
     "bujairami-red-eclipse|eau de parfum": {
       "stock": "out",
-      "checked": 1794396055
+      "checked": 1797721532
     },
     "bujairami-short-n-sweet|eau de parfum": {
       "stock": "out",
       "checked": 1794371043
     },
     "bujairami-ripper|eau de parfum": {
-      "stock": "out",
-      "checked": 1794370948
+      "stock": "in",
+      "checked": 1797721592
     },
     "bujairami-non-stop|extrait de parfum": {
       "stock": "out",
@@ -74,8 +70,8 @@
       "checked": 1794395725
     },
     "bujairami-enforcer|eau de parfum": {
-      "stock": "out",
-      "checked": 1794395817
+      "stock": "in",
+      "checked": 1797721570
     },
     "bujairami-blackjack|eau de parfum": {
       "stock": "out",
@@ -86,8 +82,8 @@
       "checked": 1794370951
     },
     "bujairami-gas|extrait de parfum": {
-      "stock": "out",
-      "checked": 1794395912
+      "stock": "in",
+      "checked": 1797721574
     },
     "bujairami-ibiza|extrait de parfum": {
       "stock": "out",
@@ -115,7 +111,7 @@
     },
     "bujairami-tea-splash|eau de parfum": {
       "stock": "out",
-      "checked": 1794396056
+      "checked": 1797721535
     },
     "bujairami-stylish|eau de parfum": {
       "stock": "out",
@@ -137,13 +133,125 @@
       "stock": "out",
       "checked": 1794395984
     },
+    "bujairami-dominus|eau de parfum": {
+      "stock": "out",
+      "checked": 1797721512
+    },
+    "bujairami-final-boss|extrait de parfum": {
+      "stock": "out",
+      "checked": 1797721521
+    },
+    "bujairami-high-society|extrait de parfum": {
+      "stock": "out",
+      "checked": 1797721524
+    },
+    "bujairami-powder-affair|extrait de parfum": {
+      "stock": "out",
+      "checked": 1797721529
+    },
+    "bujairami-tempted|extrait de parfum": {
+      "stock": "out",
+      "checked": 1797721539
+    },
+    "bujairami-top-tier|extrait de parfum": {
+      "stock": "out",
+      "checked": 1797721542
+    },
+    "bujairami-madness|eau de parfum": {
+      "stock": "out",
+      "checked": 1797721545
+    },
+    "bujairami-mafia-boss|extrait de parfum": {
+      "stock": "out",
+      "checked": 1797721548
+    },
     "bujairami-only-ever|eau de parfum": {
       "stock": "in",
-      "checked": 1794396061
+      "checked": 1797721549
     },
     "bujairami-too-damn-good|extrait de parfum": {
       "stock": "in",
-      "checked": 1794396064
+      "checked": 1797721552
+    },
+    "bujairami-ace|eau de parfum": {
+      "stock": "in",
+      "checked": 1797721555
+    },
+    "bujairami-bad-n-boujee|eau de parfum": {
+      "stock": "out",
+      "checked": 1797721558
+    },
+    "bujairami-chic-wood|eau de parfum": {
+      "stock": "out",
+      "checked": 1797721561
+    },
+    "bujairami-darkwood|extrait de parfum": {
+      "stock": "out",
+      "checked": 1797721563
+    },
+    "bujairami-delulu|extrait de parfum": {
+      "stock": "out",
+      "checked": 1797721566
+    },
+    "bujairami-electric-romance|eau de parfum": {
+      "stock": "out",
+      "checked": 1797721568
+    },
+    "bujairami-ivory-kiss|eau de parfum": {
+      "stock": "out",
+      "checked": 1797721577
+    },
+    "bujairami-mastermind|extrait de parfum": {
+      "stock": "out",
+      "checked": 1797721580
+    },
+    "bujairami-miss-vanilla|extrait de parfum": {
+      "stock": "in",
+      "checked": 1797721582
+    },
+    "bujairami-mohabbat|eau de parfum": {
+      "stock": "in",
+      "checked": 1797721584
+    },
+    "bujairami-psycho|extrait de parfum": {
+      "stock": "out",
+      "checked": 1797721586
+    },
+    "bujairami-resolution|eau de parfum": {
+      "stock": "out",
+      "checked": 1797721590
+    },
+    "bujairami-ruthless-vanilla|eau de parfum": {
+      "stock": "out",
+      "checked": 1797721595
+    },
+    "bujairami-sugar-rush|eau de parfum": {
+      "stock": "out",
+      "checked": 1797721599
+    },
+    "bujairami-suns-out|eau de parfum": {
+      "stock": "in",
+      "checked": 1797721602
+    },
+    "bujairami-sweet-rebel|eau de parfum": {
+      "stock": "out",
+      "checked": 1797721605
+    },
+    "bujairami-the-hype|eau de parfum": {
+      "stock": "out",
+      "checked": 1797721607
+    },
+    "bujairami-the-rock-absolutely|eau de parfum": {
+      "stock": "out",
+      "checked": 1797721611
+    },
+    "bujairami-too-damn-clean|extrait de parfum": {
+      "stock": "out",
+      "checked": 1797721615
+    },
+    "bujairami-v-luxe|eau de parfum": {
+      "stock": "out",
+      "checked": 1797721618
     }
   }
 }

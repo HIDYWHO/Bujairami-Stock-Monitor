@@ -55,12 +55,12 @@
     "url": "https://www.fragrancenet.com/cologne/bujairami/bujairami-new-york/eau-de-parfum",
     "in_stock": true
   },
-  "bujairami-mafia-boss|extrait de parfum": {
-    "id": "503961",
-    "slug": "bujairami-mafia-boss",
-    "name": "Bujairami Mafia Boss",
-    "concentration": "extrait de parfum",
-    "url": "https://www.fragrancenet.com/cologne/bujairami/bujairami-mafia-boss/extrait-de-parfum",
+  "bujairami-extra-pulse|eau de parfum": {
+    "id": "503949",
+    "slug": "bujairami-extra-pulse",
+    "name": "Bujairami Extra Pulse",
+    "concentration": "eau de parfum",
+    "url": "https://www.fragrancenet.com/cologne/bujairami/bujairami-extra-pulse/eau-de-parfum",
     "in_stock": true
   },
   "bujairami-city-life|eau de parfum": {
@@ -71,28 +71,29 @@
     "url": "https://www.fragrancenet.com/cologne/bujairami/bujairami-city-life/eau-de-parfum",
     "in_stock": true
   },
+  "bujairami-mafia-boss|extrait de parfum": {
+    "id": "503961",
+    "slug": "bujairami-mafia-boss",
+    "name": "Bujairami Mafia Boss",
+    "concentration": "extrait de parfum",
+    "url": "https://www.fragrancenet.com/cologne/bujairami/bujairami-mafia-boss/extrait-de-parfum",
+    "in_stock": false,
+    "page_verified": true
+  },
+  "bujairami-chroma|eau de parfum": {
+    "id": "503943",
+    "slug": "bujairami-chroma",
+    "name": "Bujairami Chroma",
+    "concentration": "eau de parfum",
+    "url": "https://www.fragrancenet.com/cologne/bujairami/bujairami-chroma/eau-de-parfum",
+    "in_stock": true
+  },
   "bujairami-inferno|eau de parfum": {
     "id": "524830",
     "slug": "bujairami-inferno",
     "name": "Bujairami Inferno",
     "concentration": "eau de parfum",
     "url": "https://www.fragrancenet.com/cologne/bujairami/bujairami-inferno/eau-de-parfum",
-    "in_stock": true
-  },
-  "bujairami-unforgettable|eau de parfum": {
-    "id": "503984",
-    "slug": "bujairami-unforgettable",
-    "name": "Bujairami Unforgettable",
-    "concentration": "eau de parfum",
-    "url": "https://www.fragrancenet.com/cologne/bujairami/bujairami-unforgettable/eau-de-parfum",
-    "in_stock": true
-  },
-  "bujairami-the-rock-intensely|eau de parfum": {
-    "id": "503982",
-    "slug": "bujairami-the-rock-intensely",
-    "name": "Bujairami The Rock Intensely",
-    "concentration": "eau de parfum",
-    "url": "https://www.fragrancenet.com/cologne/bujairami/bujairami-the-rock-intensely/eau-de-parfum",
     "in_stock": true
   },
   "bujairami-billionaires-club|eau de parfum": {
@@ -103,36 +104,29 @@
     "url": "https://www.fragrancenet.com/cologne/bujairami/bujairami-billionaires-club/eau-de-parfum",
     "in_stock": true
   },
-  "bujairami-extra-pulse|eau de parfum": {
-    "id": "503949",
-    "slug": "bujairami-extra-pulse",
-    "name": "Bujairami Extra Pulse",
+  "bujairami-ace|eau de parfum": {
+    "id": "503935",
+    "slug": "bujairami-ace",
+    "name": "Bujairami Ace",
     "concentration": "eau de parfum",
-    "url": "https://www.fragrancenet.com/cologne/bujairami/bujairami-extra-pulse/eau-de-parfum",
+    "url": "https://www.fragrancenet.com/cologne/bujairami/bujairami-ace/eau-de-parfum",
+    "in_stock": true,
+    "page_verified": true
+  },
+  "bujairami-breezy|eau de parfum": {
+    "id": "503941",
+    "slug": "bujairami-breezy",
+    "name": "Bujairami Breezy",
+    "concentration": "eau de parfum",
+    "url": "https://www.fragrancenet.com/cologne/bujairami/bujairami-breezy/eau-de-parfum",
     "in_stock": true
   },
-  "bujairami-date-night|eau de parfum": {
-    "id": "503946",
-    "slug": "bujairami-date-night",
-    "name": "Bujairami Date Night",
+  "bujairami-the-rock-intensely|eau de parfum": {
+    "id": "503982",
+    "slug": "bujairami-the-rock-intensely",
+    "name": "Bujairami The Rock Intensely",
     "concentration": "eau de parfum",
-    "url": "https://www.fragrancenet.com/cologne/bujairami/bujairami-date-night/eau-de-parfum",
-    "in_stock": false
-  },
-  "bujairami-ruthless-vanilla|eau de parfum": {
-    "id": "503971",
-    "slug": "bujairami-ruthless-vanilla",
-    "name": "Bujairami Ruthless Vanilla",
-    "concentration": "eau de parfum",
-    "url": "https://www.fragrancenet.com/cologne/bujairami/bujairami-ruthless-vanilla/eau-de-parfum",
-    "in_stock": true
-  },
-  "bujairami-vanilla-dream|eau de parfum": {
-    "id": "503985",
-    "slug": "bujairami-vanilla-dream",
-    "name": "Bujairami Vanilla Dream",
-    "concentration": "eau de parfum",
-    "url": "https://www.fragrancenet.com/cologne/bujairami/bujairami-vanilla-dream/eau-de-parfum",
+    "url": "https://www.fragrancenet.com/cologne/bujairami/bujairami-the-rock-intensely/eau-de-parfum",
     "in_stock": true
   },
   "bujairami-lush-fig|eau de parfum": {
@@ -143,6 +137,38 @@
     "url": "https://www.fragrancenet.com/cologne/bujairami/bujairami-lush-fig/eau-de-parfum",
     "in_stock": true
   },
+  "bujairami-fairy-dust|eau de parfum": {
+    "id": "517183",
+    "slug": "bujairami-fairy-dust",
+    "name": "Bujairami Fairy Dust",
+    "concentration": "eau de parfum",
+    "url": "https://www.fragrancenet.com/perfume/bujairami/bujairami-fairy-dust/eau-de-parfum",
+    "in_stock": true
+  },
+  "bujairami-unforgettable|eau de parfum": {
+    "id": "503984",
+    "slug": "bujairami-unforgettable",
+    "name": "Bujairami Unforgettable",
+    "concentration": "eau de parfum",
+    "url": "https://www.fragrancenet.com/cologne/bujairami/bujairami-unforgettable/eau-de-parfum",
+    "in_stock": true
+  },
+  "bujairami-date-night|eau de parfum": {
+    "id": "503946",
+    "slug": "bujairami-date-night",
+    "name": "Bujairami Date Night",
+    "concentration": "eau de parfum",
+    "url": "https://www.fragrancenet.com/cologne/bujairami/bujairami-date-night/eau-de-parfum",
+    "in_stock": false
+  },
+  "bujairami-vanilla-dream|eau de parfum": {
+    "id": "503985",
+    "slug": "bujairami-vanilla-dream",
+    "name": "Bujairami Vanilla Dream",
+    "concentration": "eau de parfum",
+    "url": "https://www.fragrancenet.com/cologne/bujairami/bujairami-vanilla-dream/eau-de-parfum",
+    "in_stock": true
+  },
   "bujairami-midnight-booz|eau de parfum": {
     "id": "503962",
     "slug": "bujairami-midnight-booz",
@@ -151,28 +177,30 @@
     "url": "https://www.fragrancenet.com/cologne/bujairami/bujairami-midnight-booz/eau-de-parfum",
     "in_stock": true
   },
-  "bujairami-breezy|eau de parfum": {
-    "id": "503941",
-    "slug": "bujairami-breezy",
-    "name": "Bujairami Breezy",
+  "bujairami-roots|eau de parfum": {
+    "id": "503970",
+    "slug": "bujairami-roots",
+    "name": "Bujairami Roots",
     "concentration": "eau de parfum",
-    "url": "https://www.fragrancenet.com/cologne/bujairami/bujairami-breezy/eau-de-parfum",
+    "url": "https://www.fragrancenet.com/cologne/bujairami/bujairami-roots/eau-de-parfum",
     "in_stock": true
   },
-  "bujairami-chroma|eau de parfum": {
-    "id": "503943",
-    "slug": "bujairami-chroma",
-    "name": "Bujairami Chroma",
+  "bujairami-enforcer|eau de parfum": {
+    "id": "503948",
+    "slug": "bujairami-enforcer",
+    "name": "Bujairami Enforcer",
     "concentration": "eau de parfum",
-    "url": "https://www.fragrancenet.com/cologne/bujairami/bujairami-chroma/eau-de-parfum",
-    "in_stock": true
+    "url": "https://www.fragrancenet.com/cologne/bujairami/bujairami-enforcer/eau-de-parfum",
+    "in_stock": true,
+    "page_verified": true,
+    "last_back_alert": 1797721618.622732
   },
-  "bujairami-fairy-dust|eau de parfum": {
-    "id": "517183",
-    "slug": "bujairami-fairy-dust",
-    "name": "Bujairami Fairy Dust",
+  "bujairami-emperor|eau de parfum": {
+    "id": "503947",
+    "slug": "bujairami-emperor",
+    "name": "Bujairami Emperor",
     "concentration": "eau de parfum",
-    "url": "https://www.fragrancenet.com/perfume/bujairami/bujairami-fairy-dust/eau-de-parfum",
+    "url": "https://www.fragrancenet.com/cologne/bujairami/bujairami-emperor/eau-de-parfum",
     "in_stock": true
   },
   "bujairami-madness-extreme|eau de parfum": {
@@ -184,22 +212,6 @@
     "in_stock": true,
     "last_back_alert": 1794349665.0405025
   },
-  "bujairami-enforcer|eau de parfum": {
-    "id": "503948",
-    "slug": "bujairami-enforcer",
-    "name": "Bujairami Enforcer",
-    "concentration": "eau de parfum",
-    "url": "https://www.fragrancenet.com/cologne/bujairami/bujairami-enforcer/eau-de-parfum",
-    "in_stock": false
-  },
-  "bujairami-roots|eau de parfum": {
-    "id": "503970",
-    "slug": "bujairami-roots",
-    "name": "Bujairami Roots",
-    "concentration": "eau de parfum",
-    "url": "https://www.fragrancenet.com/cologne/bujairami/bujairami-roots/eau-de-parfum",
-    "in_stock": true
-  },
   "bujairami-the-aftermath|eau de parfum": {
     "id": "503979",
     "slug": "bujairami-the-aftermath",
@@ -208,21 +220,30 @@
     "url": "https://www.fragrancenet.com/cologne/bujairami/bujairami-the-aftermath/eau-de-parfum",
     "in_stock": true
   },
-  "bujairami-emperor|eau de parfum": {
-    "id": "503947",
-    "slug": "bujairami-emperor",
-    "name": "Bujairami Emperor",
+  "bujairami-blackjack|eau de parfum": {
+    "id": "503939",
+    "slug": "bujairami-blackjack",
+    "name": "Bujairami Blackjack",
     "concentration": "eau de parfum",
-    "url": "https://www.fragrancenet.com/cologne/bujairami/bujairami-emperor/eau-de-parfum",
+    "url": "https://www.fragrancenet.com/cologne/bujairami/bujairami-blackjack/eau-de-parfum",
+    "in_stock": false
+  },
+  "bujairami-cracka|eau de parfum": {
+    "id": "503945",
+    "slug": "bujairami-cracka",
+    "name": "Bujairami Cracka",
+    "concentration": "eau de parfum",
+    "url": "https://www.fragrancenet.com/cologne/bujairami/bujairami-cracka/eau-de-parfum",
     "in_stock": true
   },
-  "bujairami-madness|eau de parfum": {
-    "id": "503959",
-    "slug": "bujairami-madness",
-    "name": "Bujairami Madness",
+  "bujairami-ruthless-vanilla|eau de parfum": {
+    "id": "503971",
+    "slug": "bujairami-ruthless-vanilla",
+    "name": "Bujairami Ruthless Vanilla",
     "concentration": "eau de parfum",
-    "url": "https://www.fragrancenet.com/cologne/bujairami/bujairami-madness/eau-de-parfum",
-    "in_stock": true
+    "url": "https://www.fragrancenet.com/cologne/bujairami/bujairami-ruthless-vanilla/eau-de-parfum",
+    "in_stock": false,
+    "page_verified": true
   },
   "bujairami-agha|eau de parfum": {
     "id": "503936",
@@ -230,14 +251,6 @@
     "name": "Bujairami Agha",
     "concentration": "eau de parfum",
     "url": "https://www.fragrancenet.com/cologne/bujairami/bujairami-agha/eau-de-parfum",
-    "in_stock": true
-  },
-  "bujairami-sugar-rush|eau de parfum": {
-    "id": "503977",
-    "slug": "bujairami-sugar-rush",
-    "name": "Bujairami Sugar Rush",
-    "concentration": "eau de parfum",
-    "url": "https://www.fragrancenet.com/perfume/bujairami/bujairami-sugar-rush/eau-de-parfum",
     "in_stock": true
   },
   "bujairami-special-day|eau de parfum": {
@@ -248,28 +261,22 @@
     "url": "https://www.fragrancenet.com/perfume/bujairami/bujairami-special-day/eau-de-parfum",
     "in_stock": true
   },
-  "bujairami-the-hype|eau de parfum": {
-    "id": "503980",
-    "slug": "bujairami-the-hype",
-    "name": "Bujairami The Hype",
-    "concentration": "eau de parfum",
-    "url": "https://www.fragrancenet.com/cologne/bujairami/bujairami-the-hype/eau-de-parfum",
-    "in_stock": true
-  },
-  "bujairami-cracka|eau de parfum": {
-    "id": "503945",
-    "slug": "bujairami-cracka",
-    "name": "Bujairami Cracka",
-    "concentration": "eau de parfum",
-    "url": "https://www.fragrancenet.com/cologne/bujairami/bujairami-cracka/eau-de-parfum",
-    "in_stock": true
-  },
-  "bujairami-psycho|extrait de parfum": {
-    "id": "517187",
-    "slug": "bujairami-psycho",
-    "name": "Bujairami Psycho",
+  "bujairami-gas|extrait de parfum": {
+    "id": "517184",
+    "slug": "bujairami-gas",
+    "name": "Bujairami Gas",
     "concentration": "extrait de parfum",
-    "url": "https://www.fragrancenet.com/fragrances/bujairami/bujairami-psycho/extrait-de-parfum",
+    "url": "https://www.fragrancenet.com/cologne/bujairami/bujairami-gas/extrait-de-parfum",
+    "in_stock": true,
+    "page_verified": true,
+    "last_back_alert": 1797721618.622732
+  },
+  "bujairami-i-have-money|eau de parfum": {
+    "id": "503954",
+    "slug": "bujairami-i-have-money",
+    "name": "Bujairami I Have Money",
+    "concentration": "eau de parfum",
+    "url": "https://www.fragrancenet.com/cologne/bujairami/bujairami-i-have-money/eau-de-parfum",
     "in_stock": true
   },
   "bujairami-red-static|eau de parfum": {
@@ -280,13 +287,14 @@
     "url": "https://www.fragrancenet.com/fragrances/bujairami/bujairami-red-static/eau-de-parfum",
     "in_stock": true
   },
-  "bujairami-blackjack|eau de parfum": {
-    "id": "503939",
-    "slug": "bujairami-blackjack",
-    "name": "Bujairami Blackjack",
+  "bujairami-the-hype|eau de parfum": {
+    "id": "503980",
+    "slug": "bujairami-the-hype",
+    "name": "Bujairami The Hype",
     "concentration": "eau de parfum",
-    "url": "https://www.fragrancenet.com/cologne/bujairami/bujairami-blackjack/eau-de-parfum",
-    "in_stock": false
+    "url": "https://www.fragrancenet.com/cologne/bujairami/bujairami-the-hype/eau-de-parfum",
+    "in_stock": false,
+    "page_verified": true
   },
   "bujairami-drip|extrait de parfum": {
     "id": "517182",
@@ -304,20 +312,31 @@
     "url": "https://www.fragrancenet.com/cologne/bujairami/bujairami-sweet-escape/extrait-de-parfum",
     "in_stock": false
   },
+  "bujairami-ripper|eau de parfum": {
+    "id": "503969",
+    "slug": "bujairami-ripper",
+    "name": "Bujairami Ripper",
+    "concentration": "eau de parfum",
+    "url": "https://www.fragrancenet.com/cologne/bujairami/bujairami-ripper/eau-de-parfum",
+    "in_stock": true,
+    "page_verified": true,
+    "last_back_alert": 1797721618.622732
+  },
+  "bujairami-madness|eau de parfum": {
+    "id": "503959",
+    "slug": "bujairami-madness",
+    "name": "Bujairami Madness",
+    "concentration": "eau de parfum",
+    "url": "https://www.fragrancenet.com/cologne/bujairami/bujairami-madness/eau-de-parfum",
+    "in_stock": false,
+    "page_verified": true
+  },
   "bujairami-first-date|eau de parfum": {
     "id": "503950",
     "slug": "bujairami-first-date",
     "name": "Bujairami First Date",
     "concentration": "eau de parfum",
     "url": "https://www.fragrancenet.com/perfume/bujairami/bujairami-first-date/eau-de-parfum",
-    "in_stock": true
-  },
-  "bujairami-short-cake|eau de parfum": {
-    "id": "503973",
-    "slug": "bujairami-short-cake",
-    "name": "Bujairami Short Cake",
-    "concentration": "eau de parfum",
-    "url": "https://www.fragrancenet.com/cologne/bujairami/bujairami-short-cake/eau-de-parfum",
     "in_stock": true
   },
   "bujairami-power|eau de parfum": {
@@ -328,12 +347,12 @@
     "url": "https://www.fragrancenet.com/cologne/bujairami/bujairami-power/eau-de-parfum",
     "in_stock": false
   },
-  "bujairami-i-have-money|eau de parfum": {
-    "id": "503954",
-    "slug": "bujairami-i-have-money",
-    "name": "Bujairami I Have Money",
+  "bujairami-short-cake|eau de parfum": {
+    "id": "503973",
+    "slug": "bujairami-short-cake",
+    "name": "Bujairami Short Cake",
     "concentration": "eau de parfum",
-    "url": "https://www.fragrancenet.com/cologne/bujairami/bujairami-i-have-money/eau-de-parfum",
+    "url": "https://www.fragrancenet.com/cologne/bujairami/bujairami-short-cake/eau-de-parfum",
     "in_stock": true
   },
   "bujairami-candy-crush|eau de parfum": {
@@ -344,60 +363,12 @@
     "url": "https://www.fragrancenet.com/perfume/bujairami/bujairami-candy-crush/eau-de-parfum",
     "in_stock": true
   },
-  "bujairami-the-rock-absolutely|eau de parfum": {
-    "id": "503981",
-    "slug": "bujairami-the-rock-absolutely",
-    "name": "Bujairami The Rock Absolutely",
-    "concentration": "eau de parfum",
-    "url": "https://www.fragrancenet.com/cologne/bujairami/bujairami-the-rock-absolutely/eau-de-parfum",
-    "in_stock": true
-  },
-  "bujairami-gas|extrait de parfum": {
-    "id": "517184",
-    "slug": "bujairami-gas",
-    "name": "Bujairami Gas",
-    "concentration": "extrait de parfum",
-    "url": "https://www.fragrancenet.com/cologne/bujairami/bujairami-gas/extrait-de-parfum",
-    "in_stock": false
-  },
-  "bujairami-silent-halo|eau de parfum": {
-    "id": "521405",
-    "slug": "bujairami-silent-halo",
-    "name": "Bujairami Silent Halo",
-    "concentration": "eau de parfum",
-    "url": "https://www.fragrancenet.com/cologne/bujairami/bujairami-silent-halo/eau-de-parfum",
-    "in_stock": true
-  },
-  "bujairami-the-rock-unleashed|eau de parfum": {
-    "id": "503983",
-    "slug": "bujairami-the-rock-unleashed",
-    "name": "Bujairami The Rock Unleashed",
-    "concentration": "eau de parfum",
-    "url": "https://www.fragrancenet.com/cologne/bujairami/bujairami-the-rock-unleashed/eau-de-parfum",
-    "in_stock": true
-  },
-  "bujairami-sasha|eau de parfum": {
-    "id": "503972",
-    "slug": "bujairami-sasha",
-    "name": "Bujairami Sasha",
-    "concentration": "eau de parfum",
-    "url": "https://www.fragrancenet.com/perfume/bujairami/bujairami-sasha/eau-de-parfum",
-    "in_stock": false
-  },
   "bujairami-gladiator|eau de parfum": {
     "id": "503952",
     "slug": "bujairami-gladiator",
     "name": "Bujairami Gladiator",
     "concentration": "eau de parfum",
     "url": "https://www.fragrancenet.com/cologne/bujairami/bujairami-gladiator/eau-de-parfum",
-    "in_stock": true
-  },
-  "bujairami-lychee|eau de parfum": {
-    "id": "503958",
-    "slug": "bujairami-lychee",
-    "name": "Bujairami Lychee",
-    "concentration": "eau de parfum",
-    "url": "https://www.fragrancenet.com/perfume/bujairami/bujairami-lychee/eau-de-parfum",
     "in_stock": true
   },
   "bujairami-milky-way|eau de parfum": {
@@ -408,6 +379,48 @@
     "url": "https://www.fragrancenet.com/cologne/bujairami/bujairami-milky-way/eau-de-parfum",
     "in_stock": true
   },
+  "bujairami-psycho|extrait de parfum": {
+    "id": "517187",
+    "slug": "bujairami-psycho",
+    "name": "Bujairami Psycho",
+    "concentration": "extrait de parfum",
+    "url": "https://www.fragrancenet.com/fragrances/bujairami/bujairami-psycho/extrait-de-parfum",
+    "in_stock": false,
+    "page_verified": true
+  },
+  "bujairami-lychee|eau de parfum": {
+    "id": "503958",
+    "slug": "bujairami-lychee",
+    "name": "Bujairami Lychee",
+    "concentration": "eau de parfum",
+    "url": "https://www.fragrancenet.com/perfume/bujairami/bujairami-lychee/eau-de-parfum",
+    "in_stock": true
+  },
+  "bujairami-silent-halo|eau de parfum": {
+    "id": "521405",
+    "slug": "bujairami-silent-halo",
+    "name": "Bujairami Silent Halo",
+    "concentration": "eau de parfum",
+    "url": "https://www.fragrancenet.com/cologne/bujairami/bujairami-silent-halo/eau-de-parfum",
+    "in_stock": true
+  },
+  "bujairami-sasha|eau de parfum": {
+    "id": "503972",
+    "slug": "bujairami-sasha",
+    "name": "Bujairami Sasha",
+    "concentration": "eau de parfum",
+    "url": "https://www.fragrancenet.com/perfume/bujairami/bujairami-sasha/eau-de-parfum",
+    "in_stock": false
+  },
+  "bujairami-sugar-rush|eau de parfum": {
+    "id": "503977",
+    "slug": "bujairami-sugar-rush",
+    "name": "Bujairami Sugar Rush",
+    "concentration": "eau de parfum",
+    "url": "https://www.fragrancenet.com/perfume/bujairami/bujairami-sugar-rush/eau-de-parfum",
+    "in_stock": false,
+    "page_verified": true
+  },
   "bujairami-sovereign|eau de parfum": {
     "id": "517396",
     "slug": "bujairami-sovereign",
@@ -415,14 +428,6 @@
     "concentration": "eau de parfum",
     "url": "https://www.fragrancenet.com/cologne/bujairami/bujairami-sovereign/eau-de-parfum",
     "in_stock": true
-  },
-  "bujairami-ripper|eau de parfum": {
-    "id": "503969",
-    "slug": "bujairami-ripper",
-    "name": "Bujairami Ripper",
-    "concentration": "eau de parfum",
-    "url": "https://www.fragrancenet.com/cologne/bujairami/bujairami-ripper/eau-de-parfum",
-    "in_stock": false
   },
   "bujairami-blush|eau de parfum": {
     "id": "503940",
@@ -448,12 +453,12 @@
     "url": "https://www.fragrancenet.com/fragrances/bujairami/bujairami-midnight-in-melbourne/eau-de-parfum",
     "in_stock": true
   },
-  "bujairami-bad-n-boujee|eau de parfum": {
-    "id": "503937",
-    "slug": "bujairami-bad-n-boujee",
-    "name": "Bujairami Bad N Boujee",
+  "bujairami-the-rock-unleashed|eau de parfum": {
+    "id": "503983",
+    "slug": "bujairami-the-rock-unleashed",
+    "name": "Bujairami The Rock Unleashed",
     "concentration": "eau de parfum",
-    "url": "https://www.fragrancenet.com/cologne/bujairami/bujairami-bad-n-boujee/eau-de-parfum",
+    "url": "https://www.fragrancenet.com/cologne/bujairami/bujairami-the-rock-unleashed/eau-de-parfum",
     "in_stock": true
   },
   "bujairami-notorious|eau de parfum": {
@@ -472,6 +477,15 @@
     "url": "https://www.fragrancenet.com/perfume/bujairami/bujairami-short-n-sweet/eau-de-parfum",
     "in_stock": false
   },
+  "bujairami-the-rock-absolutely|eau de parfum": {
+    "id": "503981",
+    "slug": "bujairami-the-rock-absolutely",
+    "name": "Bujairami The Rock Absolutely",
+    "concentration": "eau de parfum",
+    "url": "https://www.fragrancenet.com/cologne/bujairami/bujairami-the-rock-absolutely/eau-de-parfum",
+    "in_stock": false,
+    "page_verified": true
+  },
   "bujairami-aussie-glow|extrait de parfum": {
     "id": "517181",
     "slug": "bujairami-aussie-glow",
@@ -480,6 +494,15 @@
     "url": "https://www.fragrancenet.com/fragrances/bujairami/bujairami-aussie-glow/extrait-de-parfum",
     "in_stock": false
   },
+  "bujairami-bad-n-boujee|eau de parfum": {
+    "id": "503937",
+    "slug": "bujairami-bad-n-boujee",
+    "name": "Bujairami Bad N Boujee",
+    "concentration": "eau de parfum",
+    "url": "https://www.fragrancenet.com/cologne/bujairami/bujairami-bad-n-boujee/eau-de-parfum",
+    "in_stock": false,
+    "page_verified": true
+  },
   "bujairami-lolliepop|eau de parfum": {
     "id": "503956",
     "slug": "bujairami-lolliepop",
@@ -487,8 +510,6 @@
     "concentration": "eau de parfum",
     "url": "https://www.fragrancenet.com/perfume/bujairami/bujairami-lolliepop/eau-de-parfum",
     "in_stock": true,
-    "deep_verified": true,
-    "page_verified": true,
     "last_back_alert": 1794396064.2633636
   },
   "bujairami-flex|eau de parfum": {
@@ -580,12 +601,48 @@
     "url": "https://www.fragrancenet.com/perfume/bujairami/bujairami-cherry-lightning/eau-de-parfum",
     "in_stock": false
   },
+  "bujairami-chic-wood|eau de parfum": {
+    "id": "538147",
+    "slug": "bujairami-chic-wood",
+    "name": "Bujairami Chic Wood",
+    "concentration": "eau de parfum",
+    "url": "https://www.fragrancenet.com/fragrances/bujairami/bujairami-chic-wood/eau-de-parfum",
+    "in_stock": false,
+    "page_verified": true
+  },
+  "bujairami-darkwood|extrait de parfum": {
+    "id": "537360",
+    "slug": "bujairami-darkwood",
+    "name": "Bujairami Darkwood",
+    "concentration": "extrait de parfum",
+    "url": "https://www.fragrancenet.com/fragrances/bujairami/bujairami-darkwood/extrait-de-parfum",
+    "in_stock": false,
+    "page_verified": true
+  },
   "bujairami-dead-serious|extrait de parfum": {
     "id": "531565",
     "slug": "bujairami-dead-serious",
     "name": "Bujairami Dead Serious",
     "concentration": "extrait de parfum",
     "url": "https://www.fragrancenet.com/fragrances/bujairami/bujairami-dead-serious/extrait-de-parfum",
+    "in_stock": false,
+    "page_verified": true
+  },
+  "bujairami-delulu|extrait de parfum": {
+    "id": "538232",
+    "slug": "bujairami-delulu",
+    "name": "Bujairami Delulu",
+    "concentration": "extrait de parfum",
+    "url": "https://www.fragrancenet.com/fragrances/bujairami/bujairami-delulu/extrait-de-parfum",
+    "in_stock": false,
+    "page_verified": true
+  },
+  "bujairami-dominus|eau de parfum": {
+    "id": "533692",
+    "slug": "bujairami-dominus",
+    "name": "Bujairami Dominus",
+    "concentration": "eau de parfum",
+    "url": "https://www.fragrancenet.com/fragrances/bujairami/bujairami-dominus/eau-de-parfum",
     "in_stock": false,
     "page_verified": true
   },
@@ -606,12 +663,30 @@
     "url": "https://www.fragrancenet.com/fragrances/bujairami/bujairami-dubai-crush/eau-de-parfum",
     "in_stock": false
   },
+  "bujairami-electric-romance|eau de parfum": {
+    "id": "537498",
+    "slug": "bujairami-electric-romance",
+    "name": "Bujairami Electric Romance",
+    "concentration": "eau de parfum",
+    "url": "https://www.fragrancenet.com/fragrances/bujairami/bujairami-electric-romance/eau-de-parfum",
+    "in_stock": false,
+    "page_verified": true
+  },
   "bujairami-executor|extrait de parfum": {
     "id": "521626",
     "slug": "bujairami-executor",
     "name": "Bujairami Executor",
     "concentration": "extrait de parfum",
     "url": "https://www.fragrancenet.com/fragrances/bujairami/bujairami-executor/extrait-de-parfum",
+    "in_stock": false,
+    "page_verified": true
+  },
+  "bujairami-final-boss|extrait de parfum": {
+    "id": "537361",
+    "slug": "bujairami-final-boss",
+    "name": "Bujairami Final Boss",
+    "concentration": "extrait de parfum",
+    "url": "https://www.fragrancenet.com/fragrances/bujairami/bujairami-final-boss/extrait-de-parfum",
     "in_stock": false,
     "page_verified": true
   },
@@ -663,6 +738,15 @@
     "url": "https://www.fragrancenet.com/cologne/bujairami/bujairami-high-roller/eau-de-parfum",
     "in_stock": true
   },
+  "bujairami-high-society|extrait de parfum": {
+    "id": "537363",
+    "slug": "bujairami-high-society",
+    "name": "Bujairami High Society",
+    "concentration": "extrait de parfum",
+    "url": "https://www.fragrancenet.com/fragrances/bujairami/bujairami-high-society/extrait-de-parfum",
+    "in_stock": false,
+    "page_verified": true
+  },
   "bujairami-ibiza|extrait de parfum": {
     "id": "532079",
     "slug": "bujairami-ibiza",
@@ -686,7 +770,8 @@
     "name": "Bujairami Ivory Kiss",
     "concentration": "eau de parfum",
     "url": "https://www.fragrancenet.com/perfume/bujairami/bujairami-ivory-kiss/eau-de-parfum",
-    "in_stock": true
+    "in_stock": false,
+    "page_verified": true
   },
   "bujairami-legacy|extrait de parfum": {
     "id": "530223",
@@ -712,6 +797,15 @@
     "url": "https://www.fragrancenet.com/perfume/bujairami/bujairami-madam/eau-de-parfum",
     "in_stock": true
   },
+  "bujairami-mastermind|extrait de parfum": {
+    "id": "533697",
+    "slug": "bujairami-mastermind",
+    "name": "Bujairami Mastermind",
+    "concentration": "extrait de parfum",
+    "url": "https://www.fragrancenet.com/fragrances/bujairami/bujairami-mastermind/extrait-de-parfum",
+    "in_stock": false,
+    "page_verified": true
+  },
   "bujairami-midnight-call|extrait de parfum": {
     "id": "537364",
     "slug": "bujairami-midnight-call",
@@ -719,6 +813,24 @@
     "concentration": "extrait de parfum",
     "url": "https://www.fragrancenet.com/fragrances/bujairami/bujairami-midnight-call/extrait-de-parfum",
     "in_stock": false
+  },
+  "bujairami-miss-vanilla|extrait de parfum": {
+    "id": "521632",
+    "slug": "bujairami-miss-vanilla",
+    "name": "Bujairami Miss Vanilla",
+    "concentration": "extrait de parfum",
+    "url": "https://www.fragrancenet.com/fragrances/bujairami/bujairami-miss-vanilla/extrait-de-parfum",
+    "in_stock": true,
+    "page_verified": true
+  },
+  "bujairami-mohabbat|eau de parfum": {
+    "id": "538146",
+    "slug": "bujairami-mohabbat",
+    "name": "Bujairami Mohabbat",
+    "concentration": "eau de parfum",
+    "url": "https://www.fragrancenet.com/fragrances/bujairami/bujairami-mohabbat/eau-de-parfum",
+    "in_stock": true,
+    "page_verified": true
   },
   "bujairami-mojito-splash|extrait de parfum": {
     "id": "531162",
@@ -785,6 +897,15 @@
     "in_stock": true,
     "page_verified": true
   },
+  "bujairami-powder-affair|extrait de parfum": {
+    "id": "531163",
+    "slug": "bujairami-powder-affair",
+    "name": "Bujairami Powder Affair",
+    "concentration": "extrait de parfum",
+    "url": "https://www.fragrancenet.com/fragrances/bujairami/bujairami-powder-affair/extrait-de-parfum",
+    "in_stock": false,
+    "page_verified": true
+  },
   "bujairami-pulse|eau de parfum": {
     "id": "521637",
     "slug": "bujairami-pulse",
@@ -799,6 +920,15 @@
     "name": "Bujairami Red Eclipse",
     "concentration": "eau de parfum",
     "url": "https://www.fragrancenet.com/fragrances/bujairami/bujairami-red-eclipse/eau-de-parfum",
+    "in_stock": false,
+    "page_verified": true
+  },
+  "bujairami-resolution|eau de parfum": {
+    "id": "531164",
+    "slug": "bujairami-resolution",
+    "name": "Bujairami Resolution",
+    "concentration": "eau de parfum",
+    "url": "https://www.fragrancenet.com/fragrances/bujairami/bujairami-resolution/eau-de-parfum",
     "in_stock": false,
     "page_verified": true
   },
@@ -826,6 +956,15 @@
     "url": "https://www.fragrancenet.com/fragrances/bujairami/bujairami-summer-cherry/eau-de-parfum",
     "in_stock": false
   },
+  "bujairami-suns-out|eau de parfum": {
+    "id": "538148",
+    "slug": "bujairami-suns-out",
+    "name": "Bujairami Suns Out",
+    "concentration": "eau de parfum",
+    "url": "https://www.fragrancenet.com/fragrances/bujairami/bujairami-suns-out/eau-de-parfum",
+    "in_stock": true,
+    "page_verified": true
+  },
   "bujairami-sweet-but-psycho-intense|eau de parfum": {
     "id": "537366",
     "slug": "bujairami-sweet-but-psycho-intense",
@@ -841,7 +980,8 @@
     "name": "Bujairami Sweet Rebel",
     "concentration": "eau de parfum",
     "url": "https://www.fragrancenet.com/perfume/bujairami/bujairami-sweet-rebel/eau-de-parfum",
-    "in_stock": true
+    "in_stock": false,
+    "page_verified": true
   },
   "bujairami-tea-splash|eau de parfum": {
     "id": "531167",
@@ -849,6 +989,15 @@
     "name": "Bujairami Tea Splash",
     "concentration": "eau de parfum",
     "url": "https://www.fragrancenet.com/fragrances/bujairami/bujairami-tea-splash/eau-de-parfum",
+    "in_stock": false,
+    "page_verified": true
+  },
+  "bujairami-tempted|extrait de parfum": {
+    "id": "537500",
+    "slug": "bujairami-tempted",
+    "name": "Bujairami Tempted",
+    "concentration": "extrait de parfum",
+    "url": "https://www.fragrancenet.com/fragrances/bujairami/bujairami-tempted/extrait-de-parfum",
     "in_stock": false,
     "page_verified": true
   },
@@ -876,6 +1025,15 @@
     "url": "https://www.fragrancenet.com/fragrances/bujairami/bujairami-the-sheikh/eau-de-parfum",
     "in_stock": true
   },
+  "bujairami-too-damn-clean|extrait de parfum": {
+    "id": "533701",
+    "slug": "bujairami-too-damn-clean",
+    "name": "Bujairami Too Damn Clean",
+    "concentration": "extrait de parfum",
+    "url": "https://www.fragrancenet.com/fragrances/bujairami/bujairami-too-damn-clean/extrait-de-parfum",
+    "in_stock": false,
+    "page_verified": true
+  },
   "bujairami-too-damn-good|extrait de parfum": {
     "id": "521641",
     "slug": "bujairami-too-damn-good",
@@ -885,13 +1043,23 @@
     "in_stock": true,
     "page_verified": true
   },
+  "bujairami-top-tier|extrait de parfum": {
+    "id": "537367",
+    "slug": "bujairami-top-tier",
+    "name": "Bujairami Top Tier",
+    "concentration": "extrait de parfum",
+    "url": "https://www.fragrancenet.com/fragrances/bujairami/bujairami-top-tier/extrait-de-parfum",
+    "in_stock": false,
+    "page_verified": true
+  },
   "bujairami-v-luxe|eau de parfum": {
     "id": "533702",
     "slug": "bujairami-v-luxe",
     "name": "Bujairami V-Luxe",
     "concentration": "eau de parfum",
     "url": "https://www.fragrancenet.com/perfume/bujairami/bujairami-v-luxe/eau-de-parfum",
-    "in_stock": true
+    "in_stock": false,
+    "page_verified": true
   },
   "bujairami-vanilla-storm|eau de parfum": {
     "id": "521642",
