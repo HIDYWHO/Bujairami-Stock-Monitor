@@ -705,3 +705,7 @@ NEW LISTING:
     https://www.fragrancenet.com/fragrances/bujairami/bujairami-too-damn-clean/extrait-de-parfum
   - Bujairami Top Tier (extrait de parfum) (sold out)
     https://www.fragrancenet.com/fragrances/bujairami/bujairami-top-tier/extrait-de-parfum
+[2026-12-19 23:08:25] Bujairami monitor went quiet [GitHub]
+No good check for 5.3 h (2 failed runs).
+Latest: page 1 fetch failed: 403 Client Error: Forbidden for url: https://www.fragrancenet.com/fragrances/bujairami
+Silence right now does NOT mean nothing is in stock.

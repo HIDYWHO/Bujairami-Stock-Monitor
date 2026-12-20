@@ -1,8 +1,8 @@
 {
   "status": "down",
-  "fails": 1,
+  "fails": 2,
   "down_since": 1797731319.0940425,
-  "alerted": false,
-  "last_alert": 0,
+  "alerted": true,
+  "last_alert": 1797750505.4921846,
   "reason": "page 1 fetch failed: 403 Client Error: Forbidden for url: https://www.fragrancenet.com/fragrances/bujairami"
 }
