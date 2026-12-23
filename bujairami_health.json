@@ -1,6 +1,6 @@
 {
   "status": "down",
-  "fails": 15,
+  "fails": 16,
   "down_since": 1797731319.0940425,
   "alerted": true,
   "last_alert": 1797750505.4921846,
